@@ -17,12 +17,12 @@ and carried from one Short to the next in a series.
 ## Run
 
 ```sh
-node main.ts   # writes the formula (277 chars) to /output/entry.txt
+node main.ts   # writes the formula (280 chars) to /output/entry.txt
 ```
 
 ## The formula
 
-> HOOK 0-2s: 06:00 alarm CU, 'AI farmed all night—how much?' Loop=Δ.
+> HOOK 0-2s: 06:00 alarm CU, 'AI farmed all night—how much?' Loop=Δbal.
 > CAPS: word-by-word Anton low-ctr, $/nums/verbs yel.
 > MAP: 2-8 bal; 8-20 02:00/03:30/05:00 ea; re-hook@15 it broke;
 > 20-26 fail; 26-30 bal+Q=next; same locks, new loop.
